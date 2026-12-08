@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "quest": {
-    "desc": "Kalahkan 3 Serigala Hitam di Hutan Berburu.",
+    "desc": "Kalahkan 3 Laba-laba Merah di Hutan Berburu.",
     "kind": "kill",
-    "match": "Serigala Hitam",
+    "match": "Laba-laba Merah",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Serigala Hitam"
+    "title": "Buru Laba-laba Merah"
   }
 }
