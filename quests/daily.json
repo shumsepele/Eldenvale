@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "quest": {
-    "desc": "Kalahkan 3 Babi Hutan di Hutan Berburu.",
+    "desc": "Kalahkan 3 Slime Hijau di Hutan Berburu.",
     "kind": "kill",
-    "match": "Babi Hutan",
+    "match": "Slime Hijau",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Babi Hutan"
+    "title": "Buru Slime Hijau"
   }
 }
