@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "quest": {
-    "desc": "Kalahkan 3 Golem Lumut di Hutan Berburu.",
+    "desc": "Kalahkan 3 Goblin di Hutan Berburu.",
     "kind": "kill",
-    "match": "Golem Lumut",
+    "match": "Goblin",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Golem Lumut"
+    "title": "Buru Goblin"
   }
 }
