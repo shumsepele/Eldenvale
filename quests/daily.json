@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "quest": {
-    "desc": "Kalahkan 3 Goblin di Hutan Berburu.",
+    "desc": "Kalahkan 3 Kerangka di Hutan Berburu.",
     "kind": "kill",
-    "match": "Goblin",
+    "match": "Kerangka",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Goblin"
+    "title": "Buru Kerangka"
   }
 }
