@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "quest": {
-    "desc": "Kalahkan 3 Kerangka di Hutan Berburu.",
+    "desc": "Kalahkan 3 Laba-laba Merah di Hutan Berburu.",
     "kind": "kill",
-    "match": "Kerangka",
+    "match": "Laba-laba Merah",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Kerangka"
+    "title": "Buru Laba-laba Merah"
   }
 }
