@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "quest": {
-    "desc": "Kalahkan 3 Laba-laba Merah di Hutan Berburu.",
+    "desc": "Kalahkan 3 Bandit di Hutan Berburu.",
     "kind": "kill",
-    "match": "Laba-laba Merah",
+    "match": "Bandit",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Laba-laba Merah"
+    "title": "Buru Bandit"
   }
 }
