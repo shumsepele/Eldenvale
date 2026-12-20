@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "quest": {
-    "desc": "Kalahkan 3 Bandit di Hutan Berburu.",
+    "desc": "Kalahkan 3 Vampir di Hutan Berburu.",
     "kind": "kill",
-    "match": "Bandit",
+    "match": "Vampir",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Bandit"
+    "title": "Buru Vampir"
   }
 }
