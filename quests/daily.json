@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "quest": {
-    "desc": "Kalahkan 3 Vampir di Hutan Berburu.",
+    "desc": "Kalahkan 3 Ghoul di Hutan Berburu.",
     "kind": "kill",
-    "match": "Vampir",
+    "match": "Ghoul",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Vampir"
+    "title": "Buru Ghoul"
   }
 }
