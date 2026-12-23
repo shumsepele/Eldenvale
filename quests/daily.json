@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "quest": {
-    "desc": "Kalahkan 3 Babi Hutan di Hutan Berburu.",
+    "desc": "Kalahkan 3 Serigala Hitam di Hutan Berburu.",
     "kind": "kill",
-    "match": "Babi Hutan",
+    "match": "Serigala Hitam",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Babi Hutan"
+    "title": "Buru Serigala Hitam"
   }
 }
