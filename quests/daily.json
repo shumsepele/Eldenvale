@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "quest": {
-    "desc": "Kalahkan 3 Zombie di Hutan Berburu.",
+    "desc": "Kalahkan 3 Slime Hijau di Hutan Berburu.",
     "kind": "kill",
-    "match": "Zombie",
+    "match": "Slime Hijau",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Zombie"
+    "title": "Buru Slime Hijau"
   }
 }
