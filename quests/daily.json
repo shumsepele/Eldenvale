@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "quest": {
-    "desc": "Kalahkan 3 Kobra di Hutan Berburu.",
+    "desc": "Kalahkan 3 Slime Hijau di Hutan Berburu.",
     "kind": "kill",
-    "match": "Kobra",
+    "match": "Slime Hijau",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Kobra"
+    "title": "Buru Slime Hijau"
   }
 }
