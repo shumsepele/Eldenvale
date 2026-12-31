@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "quest": {
-    "desc": "Kalahkan 3 Vampir di Hutan Berburu.",
+    "desc": "Kalahkan 3 Goblin Pemanah di Hutan Berburu.",
     "kind": "kill",
-    "match": "Vampir",
+    "match": "Goblin Pemanah",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Vampir"
+    "title": "Buru Goblin Pemanah"
   }
 }
