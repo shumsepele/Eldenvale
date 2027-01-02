@@ -1,13 +1,13 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "quest": {
-    "desc": "Kalahkan 3 Serigala Hitam di Hutan Berburu.",
+    "desc": "Kalahkan 3 Raja Slime di Hutan Berburu.",
     "kind": "kill",
-    "match": "Serigala Hitam",
+    "match": "Raja Slime",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Serigala Hitam"
+    "title": "Buru Raja Slime"
   }
 }
